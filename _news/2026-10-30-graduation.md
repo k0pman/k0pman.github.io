@@ -6,4 +6,4 @@ links:
   - { name: Journey, url: "/journey/" }
 ---
 
-Completed my B.Sc. Eng. in Materials Science and Engineering at Khulna University of Engineering & Technology (KUET) with an A+ grade on my undergraduate thesis on Li₆XH₈ (X = Ti, V) hydrides.
+Completed my B.Sc. Eng. in Materials Science and Engineering at Khulna University of Engineering & Technology (KUET).

@@ -6,7 +6,7 @@
       place: Department of Materials Science and Engineering, KUET
       front_page: true
       summary: |
-        Thesis Supervisors: Tasmi Akter (Aug 2025 – Apr 2026) and Dr. Md. Salah Uddin Yusuf (May – Oct 2026). Research Mentor: Dr. Md. Saiduzzaman.
+        Supervisors: Tasmi Akter (Aug 2025 – Apr 2026) and Dr. Md. Salah Uddin Yusuf (May – Oct 2026). Research Mentor: Dr. Md. Saiduzzaman.
 
         - Led first-principles design and screening of novel complex and perovskite hydride families (transition-metal and rare-earth systems), engineering a reusable CASTEP DFT workflow from geometry relaxation to thermodynamic stability and hydrogen-storage evaluation.
         - Evaluated formation energies, harmonic phonon dispersions, electronic structures, magnetic properties, decomposition enthalpies, and gravimetric hydrogen capacities using GGA-PBE, PBEsol, and hybrid HSE06 functionals, and validated finite-temperature thermal stability through AIMD simulations.
@@ -21,8 +21,6 @@
       front_page: true
       summary: |
         CGPA 3.03/4.00 (Final three regular semesters: 3.58/4.00). Medium of Instruction: English.
-
-        - **Undergraduate Thesis (Grade: A+):** *First-Principles Study of Novel Hydrides Li₆XH₈ (X = Ti, V) for Hydrogen Storage Applications*.
 
 - section: Presentations
   entries:

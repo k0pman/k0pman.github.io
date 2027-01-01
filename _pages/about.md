@@ -27,7 +27,7 @@ social: true
 
 I am a computational materials science researcher specializing in first-principles density functional theory (DFT) and *ab initio* molecular dynamics (AIMD) to elucidate structure–property relationships and design novel energy materials—particularly solid-state complex and perovskite hydrides for hydrogen storage.
 
-I earned my B.Sc. Eng. in Materials Science and Engineering from [Khulna University of Engineering & Technology (KUET)](https://www.kuet.ac.bd/) in October 2026, where my undergraduate thesis (*Grade: A+*) investigated novel Li₆XH₈ (X = Ti, V) hydrides for hydrogen storage applications. Across 8 collaborative investigations, I have authored 2 first-authored Q1 journal articles, 5 co-authored journal publications, and 1 manuscript currently under review.
+I earned my B.Sc. Eng. in Materials Science and Engineering from [Khulna University of Engineering & Technology (KUET)](https://www.kuet.ac.bd/) in October 2026. Across 8 collaborative investigations, I have authored 2 first-authored Q1 journal articles, 5 co-authored journal publications, and 1 manuscript currently under review.
 
 <!-- Uncomment once you place your CV PDF in the repository root:
 You can [view my full CV (PDF)](/Mohammad-Shahariar-Kabir-CV.pdf).
