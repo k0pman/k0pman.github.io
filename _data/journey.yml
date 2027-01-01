@@ -1,0 +1,75 @@
+# The Journey page. Entries with `front_page: true` are also listed on the front page.
+- section: Research Experience
+  entries:
+    - date: Aug 2025 – Oct 2026
+      role: Undergraduate Researcher – Computational Materials Science
+      place: Department of Materials Science and Engineering, KUET
+      front_page: true
+      summary: |
+        Thesis Supervisors: Tasmi Akter (Aug 2025 – Apr 2026) and Dr. Md. Salah Uddin Yusuf (May – Oct 2026). Research Mentor: Dr. Md. Saiduzzaman.
+
+        - Led first-principles design and screening of novel complex and perovskite hydride families (transition-metal and rare-earth systems), engineering a reusable CASTEP DFT workflow from geometry relaxation to thermodynamic stability and hydrogen-storage evaluation.
+        - Evaluated formation energies, harmonic phonon dispersions, electronic structures, magnetic properties, decomposition enthalpies, and gravimetric hydrogen capacities using GGA-PBE, PBEsol, and hybrid HSE06 functionals, and validated finite-temperature thermal stability through AIMD simulations.
+        - Analyzed multi-parameter simulation datasets in OriginPro and Microsoft Excel to establish structure–property design criteria for solid-state hydrogen storage.
+        - Authored manuscripts, curated datasets, produced publication-grade figures, and drafted peer-review responses across 8 collaborative investigations (2 first-authored Q1 publications, 5 co-authored publications, and 1 manuscript under review).
+
+- section: Education
+  entries:
+    - date: Mar 2022 – Oct 2026
+      role: B.Sc. Eng. in Materials Science and Engineering
+      place: Khulna University of Engineering & Technology (KUET)
+      front_page: true
+      summary: |
+        CGPA 3.03/4.00 (Final three regular semesters: 3.58/4.00). Medium of Instruction: English.
+
+        - **Undergraduate Thesis (Grade: A+):** *First-Principles Study of Novel Hydrides Li₆XH₈ (X = Ti, V) for Hydrogen Storage Applications*.
+
+- section: Presentations
+  entries:
+    - date: "2026"
+      role: Failure Analysis of a Corroded Metallic Heating Component of a Water Heater
+      place: Failure Analysis Poster Competition (MSE 4214), Dept. of MSE, KUET
+      summary: Poster presentation analyzing corrosion mechanisms and failure modes of a metallic water-heater heating element.
+    - date: "2025"
+      role: Investigation of Inorganic Cubic Perovskites of Sr₃BX₃ (B = As, P; X = Br, I)
+      place: MSE 4108 Course Symposium, Dept. of MSE, KUET
+      summary: Poster presentation on first-principles physical and optoelectronic properties of inorganic cubic perovskites.
+
+- section: Honors & Awards
+  entries:
+    - date: "2026"
+      role: Best Project Award (3rd Place)
+      place: Failure Analysis Poster Competition (MSE 4214), Dept. of MSE, KUET
+      front_page: true
+      summary: Recognized for failure analysis of a corroded metallic heating component of a water heater.
+    - date: "2025"
+      role: 1st Place, Poster Presentation
+      place: MSE 4108 Course Symposium, Dept. of MSE, KUET
+      front_page: true
+      summary: First place for poster presentation on inorganic cubic perovskites Sr₃BX₃ (B = As, P; X = Br, I).
+    - date: "2023"
+      role: Technical Scholarship
+      place: Khulna University of Engineering & Technology (KUET)
+      summary: Awarded university technical scholarship for academic merit.
+
+- section: Certifications
+  entries:
+    - date: 2024 – 2025
+      role: Computer-Aided Engineering Design (60 Hours)
+      place: Central Computer Center, KUET — EDGE Project, ICT Division
+      summary: Completed 60-hour intensive training in computer-aided engineering design and modeling.
+
+- section: Leadership & Service
+  entries:
+    - date: 2024 – 2025
+      role: General Secretary
+      place: Cyborg Gaming Club, KUET
+      summary: Directed club operations and led cross-functional organizing committees to plan, budget, and execute 2 national and 5 intra-university events engaging 350+ participants.
+    - date: "2023"
+      role: Volunteer Coordinator
+      place: Hult Prize at KUET
+      summary: Coordinated event logistics, team communications, and judging schedules for a divisional social-entrepreneurship round hosting 80+ student competitors.
+    - date: 2019 – 2020
+      role: Joint Secretary
+      place: B.A.F. Shaheen College Dhaka Science Club
+      summary: Co-organized a national science festival welcoming 250+ participants, managing inter-institutional outreach and competition scheduling.
