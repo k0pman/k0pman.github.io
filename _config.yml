@@ -111,7 +111,7 @@ max_width: 930px
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # e.g. https://k0pman.github.io/assets/img/prof_pic.jpg once you add a portrait
+og_image: https://k0pman.github.io/assets/img/prof_pic.jpg # shown when the site is shared
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification

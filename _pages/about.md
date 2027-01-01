@@ -5,7 +5,7 @@ permalink: /
 
 profile:
   align: right
-  # image: prof_pic.jpg # Drop your portrait into assets/img/prof_pic.jpg and uncomment
+  image: prof_pic.jpg
   image_circular: false
   image_alt: Portrait of Mohammad Shahariar Kabir
   more_info: <p>Dhaka, Bangladesh</p>
