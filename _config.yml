@@ -7,7 +7,7 @@ first_name: Mohammad
 middle_name: Shahariar
 last_name: Kabir
 contact_note: >
-  To contact me, please email <a href="mailto:ms27.kabir@gmail.com">ms27.kabir@gmail.com</a>
+  Use the <a href="#contact">contact form</a> above or connect via LinkedIn.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Computational materials science researcher in Dhaka, Bangladesh. First-principles DFT, AIMD, and solid-state hydrogen storage materials.
 footer_text: >

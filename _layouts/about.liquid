@@ -112,7 +112,7 @@ layout: default
     {% if page.contact_form %}
       <h2 id="contact">Contact</h2>
       <p>Open to PhD opportunities and research collaborations in computational materials science and clean energy.</p>
-      {% include contact_form.liquid action=page.contact_form %}
+      {% include contact_form.liquid action=page.contact_form access_key=page.contact_form_key %}
     {% endif %}
 
     <!-- Social -->

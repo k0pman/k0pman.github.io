@@ -57,11 +57,13 @@
       event.preventDefault();
       const data = new FormData(form);
       const value = key => (data.get(key) || '').toString().trim();
-      const name = value('name'), email = value('email'), message = value('message');
+      const name = value('name'), email = value('email'), subject = value('subject'), message = value('message');
 
-      if (!name || !email || !message) {
-        status.textContent = 'Add your name, email and a message.';
-        form.elements[!name ? 'name' : !email ? 'email' : 'message'].focus();
+      if (data.get('botcheck')) return;
+
+      if (!name || !email || !subject || !message) {
+        status.textContent = 'Please fill in your name, email, subject, and message.';
+        form.elements[!name ? 'name' : !email ? 'email' : !subject ? 'subject' : 'message'].focus();
         return;
       }
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
@@ -71,19 +73,25 @@
       }
 
       submit.disabled = true;
-      status.textContent = 'Sending your message.';
+      status.textContent = 'Sending your message...';
       try {
+        const payload = { name: name, email: email, subject: subject, message: message, _replyto: email };
+        if (form.dataset.accessKey) {
+          payload.access_key = form.dataset.accessKey;
+          payload.from_name = name;
+          payload.replyto = email;
+        }
         const response = await fetch(form.action, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ name: name, email: email, message: message, _replyto: email })
+          body: JSON.stringify(payload)
         });
         if (!response.ok) throw new Error('Request failed: ' + response.status);
         form.reset();
-        status.textContent = 'Sent. I will reply to the address you gave.';
+        status.textContent = 'Message sent! I will reply to the email address you provided.';
       } catch (error) {
         console.error(error);
-        status.textContent = 'That did not send. Email ' + form.dataset.email + ' instead.';
+        status.textContent = 'Could not send right now. Please try again later or reach out via LinkedIn.';
       } finally {
         submit.disabled = false;
       }
