@@ -8,7 +8,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   image_alt: Portrait of Mohammad Shahariar Kabir
-  more_info: <p>Dhaka, Bangladesh</p>
+  more_info: <p>Researcher | Engineer</p>
 
 journey: true # table of the front_page entries in _data/journey.yml
 tech_stack: true # table from _data/tech_stack.yml
