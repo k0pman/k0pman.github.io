@@ -18,7 +18,8 @@ announcements:
   limit: 5
 selected_papers: true # papers marked selected={true} in _bibliography/papers.bib
 selected_projects: true # projects marked `selected: true` in _projects
-# contact_form: https://formspree.io/f/YOUR_FORM_ID # Optional: add your Formspree endpoint to enable the contact form
+contact_form: https://api.web3forms.com/submit
+contact_form_key: b78d8c8c-b870-4e6f-89b2-7012f65002e5
 social: true
 ---
 
