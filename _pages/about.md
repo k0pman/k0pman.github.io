@@ -15,7 +15,7 @@ tech_stack: true # table from _data/tech_stack.yml
 announcements:
   enabled: true
   scrollable: false
-  limit: 5
+  limit: 8
 selected_papers: true # papers marked selected={true} in _bibliography/papers.bib
 selected_projects: true # projects marked `selected: true` in _projects
 contact_form: https://api.web3forms.com/submit
