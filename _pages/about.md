@@ -23,7 +23,7 @@ contact_form_key: b78d8c8c-b870-4e6f-89b2-7012f65002e5
 social: true
 ---
 
-**Computational Materials Science Researcher \| DFT, AIMD & Clean Energy Materials**
+**Computational Materials Science Researcher**
 
 I am a computational materials science researcher specializing in first-principles density functional theory (DFT) and *ab initio* molecular dynamics (AIMD) to elucidate structure–property relationships and design novel energy materials—particularly solid-state complex and perovskite hydrides for hydrogen storage.
 
